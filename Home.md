@@ -29,3 +29,13 @@ known as the devil in Music. My first
 Experiments go back to a time in my 
 childhood who I was miss interpreting
 the System of Intervals.
+
+[[ Song Grapher ]]
+The Central Idea of this Processing Script
+was to transfer the Idea of a Song to a
+Graphical Expression. This little Script
+generates a Song out of different Melodies.
+Which are build up from Events which are 
+realized as Colored Rectangles in a horizontal
+Structure. The different Layers of Song Melodies
+and Events are in a relation of Color Intervals-
