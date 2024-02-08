@@ -15,7 +15,10 @@ Color in the Melody. I hope somebody
 will like this little Script and play a
 little bit with it,
 
-Song
+# Song
+https://en.wikipedia.org/wiki/Song
+https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Song
+
 Graphic
 Processing
 Music
