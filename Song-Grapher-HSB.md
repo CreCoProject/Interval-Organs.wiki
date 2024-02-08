@@ -11,7 +11,13 @@ Transformation. And the Method to mix the
 Colors. I hope somebody will like this little
 Script and play a little bit with it.
 
-Processing 
+# Processing 
+https://processing.org/
+https://processing.org/overview/
+https://en.wikipedia.org/wiki/Processing
+https://processing.org/download
+https://www.youtube.com/watch?v=sR98GIBze-c
+
 Software Development
 Computer Ar
 Song
