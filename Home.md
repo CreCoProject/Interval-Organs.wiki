@@ -38,4 +38,14 @@ generates a Song out of different Melodies.
 Which are build up from Events which are 
 realized as Colored Rectangles in a horizontal
 Structure. The different Layers of Song Melodies
-and Events are in a relation of Color Intervals-
+and Events are in a relation of Color Intervals.
+
+[[ Song Grapher HSB ]]
+This is a little Edit and further Development
+of the Song Grapher Program. In this Version
+of the Script I have over think the basically
+Color Model and I have them Changed from RGB
+to HSB. The new Model is more suitable for Artists.
+Even the calculation of the Delta Values for the
+Color Transformations have been changed. And at 
+last I have choose a new Method to Mixing the Colors.
