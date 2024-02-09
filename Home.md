@@ -58,4 +58,14 @@ The Idea behind this Script was to make a Sound
 a little bit wider. In the Past I have done this by
 a Vibrato. In this Version the Vibrato, which is
 more dynamical, gets here frozen to a stable
-Second Voice. 
+Second Voice.
+
+[[ The Third Runner ]]
+In Music the Interval of the Third are very important.
+The Consonance of Intervals can been divided in two
+Categories. The one Category are the Fifth and Fourth
+Intervals. This Class of Intervals are used for the
+arranging of Motives and Figures. The other Class of
+Consonant Intervals are the Thirds ( minor and major )
+This Intervals are mostly used in Motives and Figures.
+This Synth will generate practically a endless Motive. 
