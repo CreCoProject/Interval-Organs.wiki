@@ -1,5 +1,5 @@
 Welcome to the Documentation of the
-Frequency Acompainer. This is a very
+Frequency Accompainer. This is a very
 essay SuperCollider Script. Which is
 mostly Copy-Paste from the SuperCollider
 Documentation.The Synth which is here
@@ -14,3 +14,20 @@ Instrument . So I think to write a Open Music
 Patch who do this latter.
 I hope somebody will like this little Script,
 and play a little bit with it.
+
+SuperCollider
+Accompaniment
+Copy-Paste
+Synth
+SuperCollider Documentation
+SuperCollider UGen
+Pitch
+Pith Shifter
+Frequency
+Notes in Music
+Sound
+wide Sounds
+Vibrato
+Stationary
+Third Parallel
+Quint Parallel
