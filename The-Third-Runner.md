@@ -58,13 +58,75 @@ https://muted.io/c-major-scale/
 https://www.youtube.com/watch?v=a4aeqMhyAGk
 https://www.youtube.com/watch?v=aRJULd-8qJc
 
-Melody
-Motives in Music
-Figures in Music
-Endless Music
-Music accompaniment
-Consonance
-Theory of Consonance in Music
-Fifth Interval
-Fourth Interval
-Octave in Music 
+# Melody
+https://www.youtube.com/watch?v=Uuqitms-AqU
+https://www.youtube.com/watch?v=78Y47CYdyVY
+https://en.wikipedia.org/wiki/Melody
+https://en.wikiquote.org/wiki/Special:Search/Melody
+http://www.northernsounds.com/forum/showthread.php/59076-Lesson-8-Melody-amp-Orchestration
+
+# Motives in Music
+https://www.bbcmaestro.com/blog/what-is-a-motif-in-music
+https://en.wikipedia.org/wiki/Motif_(music)
+https://musictheory.pugetsound.edu/mt21c/MotiveSection.html
+https://www.youtube.com/watch?v=iys7Byk6xOw
+https://www.youtube.com/watch?v=PSyK_Dyyxbg
+
+# Figures in Music
+https://en.wikipedia.org/wiki/Figure_(music)
+https://www.youtube.com/watch?v=yj3j60iJeME
+https://www.youtube.com/watch?v=wxLUj1Mrars
+https://www.youtube.com/watch?v=9_0zV4fn510
+https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Figure
+
+# Endless Music
+https://soundcloud.com/endlesslabel
+https://endlesss.fm/
+https://www.endlessmusic.co.uk/
+https://www.ndlss.com/
+https://www.facebook.com/endlessmusiclabel/?locale=de_DE
+
+# Music accompaniment
+https://en.wikipedia.org/wiki/Accompaniment
+https://www.britannica.com/art/accompaniment-music
+https://www.youtube.com/watch?v=EP_flmJkdeQ
+https://www.abrsm.org/en-gb/performance-grades/accompaniment
+https://www.discoverresultsfast.com/web?q=download+accompaniment+tracks&o=1673447&cid=20704716896&agid=158627450047&utm_source=google&gclid=CjwKCAiAt5euBhB9EiwAdkXWO000g3K2Q_Rtqz8Vo5CpG5VjFAoUmU7mD__lnmFa8xdeC3t86BZ6jRoCLq4QAvD_BwE&gad_source=1&qo=semQuery&ag=fw10&an=google_s&tt=rmd&ad=semA&akid=drf-20704716896-158627450047
+
+# Consonance
+https://www.grammarly.com/blog/consonance/
+https://www.studiobinder.com/blog/what-is-consonance-definition/
+https://www.merriam-webster.com/dictionary/consonance
+https://www.yourdictionary.com/articles/examples-consonance
+https://smartblogger.com/consonance-examples/
+
+# Theory of Consonance in Music
+https://study.com/academy/lesson/dissonance-in-music-definition-examples.html
+https://en.wikipedia.org/wiki/Consonance_and_dissonance
+https://web.archive.org/web/20160303203113/http://www.sohl.com/mt/maptone.html
+https://www.youtube.com/watch?v=lsapaauFoUQ
+https://web.archive.org/web/20050313133506/http://dactyl.som.ohio-state.edu/Music829B/notes.html
+
+# Fifth Interval
+https://en.wikipedia.org/wiki/Perfect_fifth
+https://en.wikipedia.org/wiki/List_of_fifth_intervals
+https://en.wikipedia.org/wiki/Tritone
+https://en.wikipedia.org/wiki/Augmented_fifth
+https://www.youtube.com/watch?v=31NTpXaZE7s
+
+# Fourth Interval
+https://en.wikipedia.org/wiki/Perfect_fourth
+https://www.pianoscales.org/perfect-fourth.html
+https://www.youtube.com/watch?v=vWF8ZYeE5q8
+https://www.youtube.com/watch?v=0Geg-yK4Uek
+https://www.youtube.com/watch?v=_3szL9m7C_Q
+
+# Octave in Music
+https://en.wikipedia.org/wiki/Octave
+http://www.kylegann.com/Octave.html
+https://www.youtube.com/watch?v=LimCcyPiRqE
+https://www.youtube.com/watch?v=fV-p9n7upMc
+https://www.youtube.com/watch?v=VJmVrhAkUO0
+
+
+
