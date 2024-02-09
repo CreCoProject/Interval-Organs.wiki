@@ -49,3 +49,13 @@ to HSB. The new Model is more suitable for Artists.
 Even the calculation of the Delta Values for the
 Color Transformations have been changed. And at 
 last I have choose a new Method to Mixing the Colors.
+
+[[ Frequency Acompainer ]]
+This is a little and essay Script for SuperCollider.
+It's only a very essay Pitch-shifter made with a
+Copy Paste from the SuperCollider Documentation.
+The Idea behind this Script was to make a Sound
+a little bit wider. In the Past I have done this by
+a Vibrato. In this Version the Vibrato, which is
+more dynamical, gets here frozen to a stable
+Second Voice. 
