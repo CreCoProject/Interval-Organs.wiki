@@ -78,3 +78,14 @@ often used to build Songs from Motives and Figures.
 So in this special Situation we would build them 
 with Fifths. The Script for this Synth was nearly
 a Copy Paste from the Third Runner. 
+
+[[ Siamese Fifth Runner ]]
+This little SuperCollider Synth System Script plays
+a little Melody made up from Siamese Fifths. This
+Fifths are a little bit special because they have
+not the exact Pitch Interval of 700 Cents. With
+685.7 Cents they are a little bit miss tuning.
+But different Cultures have there own Systems of
+Pitch Intervals. And the aspect of Consonance in
+hearing are more a concept of training and 
+habituation.  
