@@ -68,4 +68,13 @@ Intervals. This Class of Intervals are used for the
 arranging of Motives and Figures. The other Class of
 Consonant Intervals are the Thirds ( minor and major )
 This Intervals are mostly used in Motives and Figures.
-This Synth will generate practically a endless Motive. 
+This Synth will generate practically a endless Motive.
+
+[[ Fifth Runner ]]
+This is a little Synth System which plays a Melody of
+Fifths. Fifths not usual used to build Melodies.
+Rather Thirds are used to build them. But Fifths are
+often used to build Songs from Motives and Figures.
+So in this special Situation we would build them 
+with Fifths. The Script for this Synth was nearly
+a Copy Paste from the Third Runner. 
