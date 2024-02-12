@@ -88,4 +88,13 @@ not the exact Pitch Interval of 700 Cents. With
 But different Cultures have there own Systems of
 Pitch Intervals. And the aspect of Consonance in
 hearing are more a concept of training and 
-habituation.  
+habituation.
+
+[[ 4:5 and 6:7 Runner ]]
+This little Script plays a little Melody made up
+from 4:5 and 6:7 Intervals. This Script is important
+for the Study of Intervals Systems and the 
+construction of Melodies.The Interval of 4:5 can
+been interpreted as the Fourth Interval, and the
+6:7 Interval can been interpreted as a minor Third.
+So we will get a mixture of Melodic and Song Elements.
