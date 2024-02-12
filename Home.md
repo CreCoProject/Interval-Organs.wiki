@@ -98,3 +98,15 @@ construction of Melodies.The Interval of 4:5 can
 been interpreted as the Fourth Interval, and the
 6:7 Interval can been interpreted as a minor Third.
 So we will get a mixture of Melodic and Song Elements.
+
+[[ 19 Division Runner ]]
+This little Script will play a Melody of random
+chosen Keys from a Scale with 19 Divisions of the
+Octave. The first Idea of this Synth System was to
+choose a microtonal Scale with 19 equal Divisions 
+of the Octave. The Second Idea behind this Synth
+System was to allow all Keys of this Scale to bee
+played in all Situations. Normally Such a playing
+is used of pentatonic Scales. But in this play I
+tried here with a 19 Division Scale so I get much
+of Dissonances.
