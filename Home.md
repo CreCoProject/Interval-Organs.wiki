@@ -110,3 +110,13 @@ played in all Situations. Normally Such a playing
 is used of pentatonic Scales. But in this play I
 tried here with a 19 Division Scale so I get much
 of Dissonances.
+
+[[ 7th on 19 Division Runner ]]
+This is a little Script for a SuperCollider Synth
+System which will play a little Music consistent
+of a 7th Interval from a normal Chromatic Scale
+aplayed on a 19 Steps per Octave Scale. This little
+Script brings us to a microtonal or alternative
+Scale, which is here the 19 Steps pro Octave equal
+sized Scale. And to a dissonant Interval. Te
+7th is the mirroring of a normal Second.
