@@ -103,9 +103,26 @@ https://www.youtube.com/watch?v=3tuQrKWLCKc
 https://en.wikipedia.org/wiki/Harmony
 https://www.masterclass.com/articles/music-101-what-is-harmony-and-how-is-it-used-in-music
 
-Counterpoint
-Consonance in Music
-Dissonance in Music
+# Counterpoint
+https://study.com/academy/lesson/counterpoint-in-music-definition-music-theory-examples.html
+https://en.wikipedia.org/wiki/Counterpoint
+https://www.britannica.com/art/counterpoint-music
+https://hellomusictheory.com/learn/counterpoint/
+https://www.masterclass.com/articles/how-to-play-species-counterpoint
+
+# Consonance in Music
+https://study.com/academy/lesson/dissonance-in-music-definition-examples.html
+https://en.wikipedia.org/wiki/Consonance_and_dissonance
+https://courses.physics.illinois.edu/phys406/sp2017/Lecture_Notes/P406POM_Lecture_Notes/P406POM_Lect8.pdf
+https://www.youtube.com/watch?v=GPF_dCe9EIk
+https://www.youtube.com/watch?v=fabeLu4-Ja0
+
+# Dissonance in Music
+https://www.masterclass.com/articles/dissonance-music-explained
+https://flypaper.soundfly.com/write/a-beginners-guide-to-using-dissonance-for-a-bigger-more-joyful-resolution/
+https://prodigies.com/explaining-and-understanding-musical-dissonance/
+https://www.simononsongs.com/p/what-is-dissonance
+https://mramusicplace.net/2019/02/12/what-is-musical-dissonance/
 
 
 
