@@ -120,3 +120,14 @@ Script brings us to a microtonal or alternative
 Scale, which is here the 19 Steps pro Octave equal
 sized Scale. And to a dissonant Interval. Te
 7th is the mirroring of a normal Second.
+
+[[ Dual Diatonic Scale Runner ]]
+This little Script is for a SuperCollider Synth
+System who plays two Melodies in parallel. Each
+Melody is constructed from a pure random Choice
+of Keys from two Diatonic Scales. This will get
+us very complex and irregular harmonics, The two
+Scales - each for a Melody - have a offset between
+them of 2 Semitones. So the harmonics gets even 
+more complex. The Idea for this Synth can also
+been realized with a VCV Rack. 
