@@ -92,10 +92,30 @@ https://archive.org/details/b21717114
 http://www.electropedia.org/iev/iev.nsf/d253fda6386f3a52c1257af700281ce6?OpenForm
 https://www.oberton.org/en/overtone-singing/harmonic-series/
 
-Scales in Music
-Chromatic
-Second Interval
-Emancipation of Dissonance
+# Scales in Music
+https://en.wikipedia.org/wiki/Scale_(music)
+https://www.youtube.com/watch?v=lsapaauFoUQ
+http://tones.wolfram.com/generate/advanced.html?pitch
+http://8.brm.sk/Scales_Chords.pdf
+http://www.lucytune.com/new_to_lt/pitch_05.html
 
+# Chromatic in Music
+https://en.wikipedia.org/wiki/Chromatic_scale
+http://robsilverguitars.blogspot.com/2010/05/chromatic-scales-for-guitar.html
+http://www.skytopia.com/project/scale.html
+https://ianring.com/scales/4095
+https://www.youtube.com/watch?v=WHQXb3so3RU
 
+# Second Interval
+https://en.wikipedia.org/wiki/Major_second
+https://en.wikipedia.org/wiki/Minor_second
+https://en.wikipedia.org/wiki/Diminished_third
+https://en.wikipedia.org/wiki/Whole_tone_scale
+https://www.fiveminutemozart.com/intervalsofasecond
 
+# Emancipation of Dissonance
+https://en.wikipedia.org/wiki/Emancipation_of_the_dissonance
+https://www.jstor.org/stable/40983272
+https://www.youtube.com/watch?v=1iyYQVdDMps
+https://www.youtube.com/watch?v=6GbkCbG57WE
+https://monoskop.org/images/0/0d/Harrison_Thomas_1910_The_Emancipation_of_Dissonance.pdf
