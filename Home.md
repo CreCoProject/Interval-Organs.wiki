@@ -142,3 +142,15 @@ a Interval from the Series 8:9:10:11:12. This
 Scale is chosen from the Over-Tone Series. But
 because of the high Numbers in this Series. We
 get a little Dissonant Melody.
+
+[[ 13 th Runner ]]
+In little Steps I explore here the possibilities
+of Scales and Interval. The most of the intervals
+are derivative from the Overtone Spectrum. So we
+know that lower Interval Ratios are Consonant and
+that complexes Ratios leads us to Dissonance. But
+the Question is where are the Boundaries of Dissonance
+what is to Dissonant for being Music. In the Contemporary
+Music Dissonance gets emancipated. So here I will try
+a Exploring of a Dissonance with the 13th Overtone
+Interval.
