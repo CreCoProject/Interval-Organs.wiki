@@ -131,3 +131,14 @@ Scales - each for a Melody - have a offset between
 them of 2 Semitones. So the harmonics gets even 
 more complex. The Idea for this Synth can also
 been realized with a VCV Rack. 
+
+[[ The First Pentatonic Runner ]]
+In the Past I have explained that the Pentatonic
+Scale are very useful in the construction of
+Harmonies. From a pentatonic Scale we can choose
+a random Key and builds with such Keys a very nice
+harmonic Melody. For this Pentatonic Runner we use
+a Interval from the Series 8:9:10:11:12. This
+Scale is chosen from the Over-Tone Series. But
+because of the high Numbers in this Series. We
+get a little Dissonant Melody.
