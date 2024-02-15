@@ -154,3 +154,13 @@ what is to Dissonant for being Music. In the Contemporary
 Music Dissonance gets emancipated. So here I will try
 a Exploring of a Dissonance with the 13th Overtone
 Interval.
+
+[[ Serialism Runner ]]
+The endpoint of this study will be a Serialism
+SupperCollider Synth Script. Serialism was a
+corner Stone of the evolution of contemporary
+classical Music. The Idea behind Serialism is
+that we builds connections between the Parameters
+of Sound. So we work with a Master Scale who
+has at its Steps a Combination of Values for
+each such Parameter. 
