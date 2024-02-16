@@ -176,3 +176,14 @@ in Bars of Similar inner Duration's and are Rhythmical
 changes in his total Duration. Each Bar has also a
 Master Pitch as Offset for his Functions which changes
 in Quints. 
+
+[[ Twelve Tone Runner ]]
+This will be a 12 Tone Row player. It is a Synth
+System Script for SupperCollider. The Idea and
+Method was a mile Stone in the evolution of the
+modern Classic Music. The Idea goes back to
+Arnorld Schönberg. 12 Tone Music destroys
+the usual Concepts of Harmonic. With the Idea of
+the twelve Tone Method each possible combinations
+of Notes can been played. The new System makes
+his own Rules. 
