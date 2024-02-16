@@ -164,3 +164,15 @@ that we builds connections between the Parameters
 of Sound. So we work with a Master Scale who
 has at its Steps a Combination of Values for
 each such Parameter. 
+
+[[ Cadence Runner ]]
+This is a little SuperCollider Synth Script who
+plays a little Cadence Melody. A Cadence Melody
+is build up from Functions, which are Dominants
+and Subdominant. This Functions are then often
+introduce to the Melody with Parallel and Counters
+of this Functions. This Cadences then are played
+in Bars of Similar inner Duration's and are Rhythmical
+changes in his total Duration. Each Bar has also a
+Master Pitch as Offset for his Functions which changes
+in Quints. 
