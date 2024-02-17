@@ -187,3 +187,14 @@ the usual Concepts of Harmonic. With the Idea of
 the twelve Tone Method each possible combinations
 of Notes can been played. The new System makes
 his own Rules. 
+
+[[ First Serialism 12 Tone Runner ]]
+This will be a little SuperCollier Script which
+plays a little Serialism Melody in a 12 Tone
+Fashion. This means that all Sound Parameters
+are controlled by a connected System of Scales
+Which are applayed by a Master Scale which will
+be used in a 12 Tone Music Parameter style.
+The Ideas of Serialism and 12 Tone Music was
+important to the evolution of modern Classic
+Music.
