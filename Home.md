@@ -198,3 +198,14 @@ be used in a 12 Tone Music Parameter style.
 The Ideas of Serialism and 12 Tone Music was
 important to the evolution of modern Classic
 Music.
+
+[[ Second Serialism 12 Tone Runner ]]
+This was a Future development of the First Serialism
+12 Tone Runner. The great change was that now by
+a Transformation of the 12 Tone Scale every one
+Parameter Scale is Permuted. The Idea for this
+Synth comes from the invention of the Serialism
+Music. A Composition Paradigm which was a mile Stone
+in the Evolution of modern Classic Music. It was as
+first invited as 12 Tone Music by Arnorld Schoenberg
+and latter evolved to Serialism by Karlheinz Stockhausen
