@@ -79,9 +79,23 @@ http://eamusic.dartmouth.edu/~larry/published_articles/divisions_of_the_tetracho
 http://microtonalismo.com/
 http://anaphoria.com/wilson.html
 
-Examples of Microtonality
-Pythagorean Commata
-Octave
+# Examples of Microtonality
+https://www.youtube.com/watch?v=q1XOnIk2ai8
+https://www.youtube.com/watch?v=OR0B6nWlMgA
+https://www.classicfm.com/discover-music/pop-songs-that-use-microtones/
+https://www.reddit.com/r/musictheory/comments/w95r6k/what_are_some_popular_microtonal_songs/
+https://cklixx.people.wm.edu/teaching/math400/Wu-paper2.pdf
+
+# Pythagorean Commata
+https://hrstraub.ch/en/how-does-the-pythagorean-comma-come-about/
+https://en.wikipedia.org/wiki/Pythagorean_comma
+https://en.wikipedia.org/wiki/Holdrian_comma
+https://en.wikipedia.org/wiki/Schisma
+https://www.youtube.com/watch?v=ZJhhQw607As
+
+# Octave
+https://en.wikipedia.org/wiki/Octave
+
 Scales
 Chromatic
 Modern Classic Music
