@@ -209,3 +209,12 @@ Music. A Composition Paradigm which was a mile Stone
 in the Evolution of modern Classic Music. It was as
 first invited as 12 Tone Music by Arnorld Schoenberg
 and latter evolved to Serialism by Karlheinz Stockhausen
+
+[[ 19 Scale Fifth Player ]]
+This is a first Experiment with a 19 Step equal Division
+Octave Scale. This little SupperCollider Synth Script
+plays a 5th from a traditional Scale transformed to the
+19 Step equal Division microtonality Scale. microtonality
+was even a third mile stone to the evolution of modern 
+classic Music. The Invention of Microtonality was driven
+from the Problem of Tuning in the traditional Scales.
