@@ -16,15 +16,69 @@ are a little bit misstuning. I hope somebody will
 like this little Script and plays a little bit with
 it.
 
-SuperCollider
-Synth
-SupperCollider Examples
-Five
-5th in Music
-Dominant in Music 
-Nineteen
-19 equal Division Scale
-Microtonalit
+# SuperCollider
+https://supercollider.github.io/
+https://www.youtube.com/watch?v=vzspylL9Bh0
+https://supercollider.github.io/downloads.html
+https://github.com/supercollider/supercollider
+https://en.wikipedia.org/wiki/SuperCollider
+
+# Synth
+https://www.youtube.com/watch?v=iBXxk5jFwok
+https://www.youtube.com/watch?v=dTBzF7etEy8
+https://www.youtube.com/watch?v=c7OvSFOCaSA
+https://www.youtube.com/watch?v=UmcOvAv-egI
+https://en.wikipedia.org/wiki/Synthesizer
+
+# SupperCollider Examples
+https://supercollider.github.io/examples.html
+https://w2.mat.ucsb.edu/l.putnam/sc3one/index.html
+https://gist.github.com/ptrv/3694263
+https://composerprogrammer.com/teaching/supercollider/sctutorial/tutorial.html
+https://sccode.org/
+
+# Five
+https://en.wikipedia.org/wiki/5
+https://commons.wikimedia.org/wiki/Category:5_(number)
+https://www.collinsdictionary.com/dictionary/english/five
+https://www.merriam-webster.com/dictionary/five
+https://www.abbreviations.com/five
+
+# 5th in Music
+https://en.wikipedia.org/wiki/Perfect_fifth
+https://en.wikipedia.org/wiki/All_fifths_tuning
+https://web.archive.org/web/20121129223821/http://www.tkinstruments.com/5ths_tuned_guitar_and_bass.htm
+https://www.youtube.com/watch?v=31NTpXaZE7s
+https://www.youtube.com/watch?v=_rR41HOvbCE
+
+# Dominant in Music 
+https://www.britannica.com/art/dominant
+https://en.wikipedia.org/wiki/Dominant_(music)
+https://en.wikipedia.org/wiki/Predominant_chord
+https://en.wikipedia.org/wiki/Secondary_dominant
+https://en.wikipedia.org/wiki/Secondary_leading-tone_chord
+
+# Nineteen
+https://de.wiktionary.org/wiki/nineteen
+https://simple.wikipedia.org/wiki/19_(number)
+https://en.wikipedia.org/wiki/19_(number)
+https://www.virtuescience.com/19.html
+https://primes.utm.edu/curios/page.php/19.html
+
+# 19 equal Division Scale
+https://melodeonmusic.com/2013/11/02/19-tone-equal-temperament/
+https://www.offtonic.com/blog/?p=97
+https://www.wikiwand.com/en/19_equal_temperament
+https://academic-accelerator.com/encyclopedia/19-equal-temperament
+http://www.tonalsoft.com/enc/number/19edo.aspx
+
+# Microtonalit
+https://en.wikipedia.org/wiki/Microtone_(music)
+https://web.archive.org/web/20080515230851/http://emusician.com/tutorials/emusic_playing_cracks/
+http://eamusic.dartmouth.edu/~larry/published_articles/divisions_of_the_tetrachord/index.html
+http://microtonalismo.com/
+http://anaphoria.com/wilson.html
+
 Examples of Microtonality
 Pythagorean Commata
 Octave
