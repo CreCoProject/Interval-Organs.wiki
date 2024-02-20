@@ -218,3 +218,13 @@ plays a 5th from a traditional Scale transformed to the
 was even a third mile stone to the evolution of modern 
 classic Music. The Invention of Microtonality was driven
 from the Problem of Tuning in the traditional Scales.
+
+[[ 19 Scale Composer ]]
+This little Script is for a SupperCollider Synth System
+which plays a little Melody on the 19 Step equal Division
+Scale. This Script should show in which way a Music is
+played about such a Scale. The Melody at self is created
+from Fifths Fourths and Thirds from Traditional Scales
+transformed to the 19 Step equal Divided Octave Scale.
+Such a Scale leads us to Micrtonalism. Which was a big
+milestone in the development of modern classic Music.
